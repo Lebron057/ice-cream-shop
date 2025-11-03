@@ -74,4 +74,13 @@ main {
     .img {
         width: 350px;
     }
+
+    .tipos-sorvetes {
+        width: 350px;
+        margin-top: 15px;
+    }
+
+    .mini-sorvete {
+        width: 70px;
+    }
 }
