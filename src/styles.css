@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap');
+
+:root {
+    --rosa-escuro: #BE1241;
+    --rosa-claro: #F64776;
+
+    --fonte-principal: "Montserrat", sans-serif; 
+    --fonte-destaque: "Pacifico", cursive;
+}
